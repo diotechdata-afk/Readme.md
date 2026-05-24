@@ -1,0 +1,18 @@
+# AI Governance Assessment Checklist
+
+## Areas Reviewed
+- AI system purpose
+- Data privacy risks
+- Model explainability
+- Human oversight
+- Vendor risk
+- Security controls
+- Bias and fairness
+- Incident response
+- Regulatory exposure
+
+## Frameworks Mapped
+- ISO/IEC 42001
+- NIST AI RMF
+- OWASP Top 10 for LLM Applications
+- Privacy-by-design principles
